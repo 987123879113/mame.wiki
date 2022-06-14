@@ -4,4 +4,4 @@
 ## beatmania III Append 6th Mix (`bm36th`)
 ## beatmania III Append 7th Mix (`bm37th`)
 ## beatmania III THE FINAL (`bm3final`)
-TODO
+No installation required. Just start the game.
