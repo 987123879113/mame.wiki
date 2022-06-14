@@ -65,4 +65,4 @@ Press test button to install GC910JA. Select the left option ("はい") and pres
 After restarting the machine, you will be asked if you have the "GN884/GC884 JA" security cartridge inserted after the flash ROM check finishes. Select the left option ("はい") and press start. Once the update verification has completed, the game will tell you that the conversion has completed and ask you to insert the "GC910 JA" security cart again. Press tab and go to the "Slot Devices" section. Change the cassette from "install" to "game" then select "Reset Machine". Once you reset the machine you should boot into the game.
 
 ## Dance Dance Revolutions Kids (`ddrkids`)
-TODO
+No installation required. Just start the game.
