@@ -12,17 +12,7 @@
 | ddr2mla | Dance Dance Revolution 2nd Mix - Link Ver | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddr2mc | Dance Dance Revolution 2nd Mix with beatmaniaIIDX CLUB VERSiON | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddr2mc2 | Dance Dance Revolution 2nd Mix with beatmaniaIIDX substream CLUB VERSiON 2 | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddrbocd | Dance Dance Revolution Best of Cool Dancers | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddrsbm | Dance Dance Revolution Solo Bass Mix | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddrkara | Dance Dance Revolution Karaoke Mix | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| dstagea | Dancing Stage | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| dstage | Dancing Stage - Internet Ranking Ver | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| dsftkd | Dancing Stage featuring TRUE KiSS DESTiNATiON | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddrjb | Revolution | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddrjb | Revolution | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddrjb | Revolution | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddrjb | Revolution | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddrjb | Revolution | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddr3mj | Dance Dance Revolution 3rd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | ddr3ma | Dance Dance Revolution 3rd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | ddr3mka | Dance Dance Revolution 3rd Mix - Ver.Korea | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
@@ -34,18 +24,23 @@
 | ddr4ms | Dance Dance Revolution 4th Mix Solo | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | ddr4mp | Dance Dance Revolution 4th Mix Plus | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | ddr4mps | Dance Dance Revolution 4th Mix Plus Solo | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| ddrs2kj | Dance Dance Revolution Solo 2000 | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| ddrs2k | Dance Dance Revolution Solo 2000 | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| dsfdr | Dancing Stage Featuring Disney's Rave | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | ddr5m | Dance Dance Revolution 5th Mix | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
 | ddrmax | DDRMAX - Dance Dance Revolution 6th Mix | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
 | ddrmax2 | DDRMAX2 - Dance Dance Revolution 7th Mix | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
 | ddrextrm | Dance Dance Revolution Extreme | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| ddrsbm | Dance Dance Revolution Solo Bass Mix | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| ddrs2kj | Dance Dance Revolution Solo 2000 | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| ddrs2k | Dance Dance Revolution Solo 2000 | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| dsfdr | Dancing Stage Featuring Disney's Rave | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| ddrbocd | Dance Dance Revolution Best of Cool Dancers | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddrusa | Dance Dance Revolution USA | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| dsem | Dancing Stage Euro Mix | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| dsem2 | Dancing Stage Euro Mix 2  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| dsftkd | Dancing Stage featuring TRUE KiSS DESTiNATiON | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | dsfdct | Dancing Stage featuring Dreams Come True | [See here](#dsfdct) |
 | dsfdcta | Dancing Stage featuring Dreams Come True | [See here](#dsfdcta) |
+| dstagea | Dancing Stage | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| dstage | Dancing Stage - Internet Ranking Ver | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| dsem | Dancing Stage Euro Mix | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| dsem2 | Dancing Stage Euro Mix 2  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
 | ddrkids | Dance Dance Revolutions Kids | No installation |
 
 
