@@ -1,7 +1,9 @@
 # Installation
-## beatmania III (`bm3`)
-## beatmania III Append Core Remix (`bm3core`)
-## beatmania III Append 6th Mix (`bm36th`)
-## beatmania III Append 7th Mix (`bm37th`)
-## beatmania III THE FINAL (`bm3final`)
-No installation required. Just start the game.
+
+| MAME name | Game Name | Installation Instructions |
+|-----------|-----------|--------------|
+| bm3 | beatmania III  | No installation |
+| bm3core | beatmania III Append Core Remix  | No installation |
+| bm36th | beatmania III Append 6th Mix  | No installation |
+| bm37th | beatmania III Append 7th Mix  | No installation |
+| bm3final | beatmania III THE FINAL  | No installation |
