@@ -1,3 +1,6 @@
+# Installation
+IF YOU ARE INSTALLING ON REAL HARDWARE: Be sure to set DIPSW 4 to ON to boot from the CD-ROM for installation. Switch DIPSW 4 to OFF when you've finished installation to boot from the flash card.
+
 ## DrumMania (`drmn`/`drmnu`/`drmna`)
 ## Guitar Freaks (`gtrfrksjc`/`gtrfrksac`/`gtrfrksuc`/`gtrfrksc`)
 ## Guitar Freaks Ver 1.01 (`gtrfrksj`/`gtrfrksu`/`gtrfrksa`/`gtrfrks`)
