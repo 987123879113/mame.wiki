@@ -10,4 +10,4 @@
 ## beatmania IIDX 6th style (`bmiidx6`/`bmiidx6a`)
 ## beatmania IIDX 7th style (`bmiidx7`/`bmiidx7a`)
 ## beatmania IIDX 8th style (`bmiidx8`)
-TODO
+Press test button to enter the operator menu when it says "E150 BACKUP DATA ERROR". Select the "BACKUP CLEAR" entry then exit the menu to start the game.
