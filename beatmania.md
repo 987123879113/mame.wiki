@@ -1,0 +1,18 @@
+# Installation
+## beatmania (`bm1stmix`)
+## beatmania 2nd MIX (`bm2ndmix`/`bm2ndmxa`)
+## beatmania 3rd MIX (`bm3rdmix`)
+## beatmania 4th MIX  (`bm4thmix`)
+## beatmania 5th MIX (`bm5thmix`)
+## beatmania 6th MIX (`bm6thmix`)
+## beatmania 7th MIX (`bm7thmix`)
+## beatmania Club MIX (`bmclubmx`)
+## beatmania complete MIX (`bmcompmx`/`bmcompmxb`/`bmcmxaac`)
+## beatmania complete MIX 2 (`bmcompm2`)
+## beatmania CORE REMIX  (`bmcorerm`)
+## beatmania featuring Dreams Come True  (`bmdct`)
+## beatmania THE FINAL (`bmfinal`)
+## beatstage 4th MIX (`bs4thmix`)
+## hiphopmania complete MIX (`hmcompmx`)
+## hiphopmania complete MIX 2 (`hmcompm2`)
+No installation required. Just start the game.
