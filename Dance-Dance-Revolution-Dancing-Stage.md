@@ -39,6 +39,8 @@ You will see "INFO 506" when installation is finished. When you see "INFO 506", 
 
 **Note:** If you see "NOTE 605" on boot then press the test button to clear the RTC-RAM and continue as normal. If you are running on real hardware and see this every time you boot, it means that your RTC battery is dead and needs to be replaced.
 
+**Note:** If you see "INFO 500" during boot then you forgot to switch the install cart to the game cart. Press tab and go to the "Slot Devices" section again and change the cassette from "install" back to "game". Select "Reset Machine" to restart game.
+
 ## Dance Dance Revolution 5th Mix (`ddr5m`)  
 ## DDRMAX - Dance Dance Revolution 6th Mix (`ddrmax`)  
 ## DDRMAX2 - Dance Dance Revolution 7th Mix (`ddrmax2`)  
