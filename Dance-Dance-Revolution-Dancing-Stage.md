@@ -1,4 +1,6 @@
 # Installation
+IF YOU ARE INSTALLING ON REAL HARDWARE: Be sure to set DIPSW 4 to ON to boot from the CD-ROM for installation. Switch DIPSW 4 to OFF when you've finished installation to boot from the flash card.
+
 ## Dance Dance Revolution (`ddrja`/`ddrjb`)
 It is not possible to install or play these specific games because of incomplete data. You can play the Internet Ranking Ver (also referred to as DDR 1.5 by some people) instead.
 
