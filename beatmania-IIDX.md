@@ -2,24 +2,24 @@
 
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
-| bmiidx | beatmania | [See here](#installation-method) |
-| bmiidxa | beatmania | [See here](#installation-method) |
-| bmiidxc | beatmania | [See here](#installation-method) |
-| bmiidxca | beatmania | [See here](#installation-method) |
-| bmiidxs | beatmania | [See here](#installation-method) |
-| bmiidxsa | beatmania | [See here](#installation-method) |
-| bmiidxc2 | beatmania | [See here](#installation-method) |
-| bmiidx2 | beatmania | [See here](#installation-method) |
-| bmiidx3 | beatmania | [See here](#installation-method) |
-| bmiidx3b | beatmania | [See here](#installation-method) |
-| bmiidx3a | beatmania | [See here](#installation-method) |
-| bmiidx4 | beatmania | [See here](#installation-method) |
-| bmiidx5 | beatmania | [See here](#installation-method) |
-| bmiidx6 | beatmania | [See here](#installation-method) |
-| bmiidx6a | beatmania | [See here](#installation-method) |
-| bmiidx7 | beatmania | [See here](#installation-method) |
-| bmiidx7a | beatmania | [See here](#installation-method) |
-| bmiidx8 | beatmania | [See here](#installation-method) |
+| bmiidx | beatmania IIDX | [See here](#installation-method) |
+| bmiidxa | beatmania IIDX | [See here](#installation-method) |
+| bmiidxc | beatmania IIDX with DDR 2nd Club Version | [See here](#installation-method) |
+| bmiidxca | beatmania IIDX with DDR 2nd Club Version | [See here](#installation-method) |
+| bmiidxs | beatmania IIDX Substream | [See here](#installation-method) |
+| bmiidxsa | beatmania IIDX Substream | [See here](#installation-method) |
+| bmiidxc2 | beatmania IIDX Substream with DDR 2nd Club Version 2 | [See here](#installation-method) |
+| bmiidx2 | beatmania IIDX 2nd style | [See here](#installation-method) |
+| bmiidx3 | beatmania IIDX 3rd style | [See here](#installation-method) |
+| bmiidx3b | beatmania IIDX 3rd style | [See here](#installation-method) |
+| bmiidx3a | beatmania IIDX 3rd style | [See here](#installation-method) |
+| bmiidx4 | beatmania IIDX 4th style | [See here](#installation-method) |
+| bmiidx5 | beatmania IIDX 5th style | [See here](#installation-method) |
+| bmiidx6 | beatmania IIDX 6th style | [See here](#installation-method) |
+| bmiidx6a | beatmania IIDX 6th style | [See here](#installation-method) |
+| bmiidx7 | beatmania IIDX 7th style | [See here](#installation-method) |
+| bmiidx7a | beatmania IIDX 7th style | [See here](#installation-method) |
+| bmiidx8 | beatmania IIDX 8th style | [See here](#installation-method) |
 
 
 ### Installation Method
