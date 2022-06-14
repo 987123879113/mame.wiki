@@ -3,6 +3,7 @@
 | ERROR 147 | Checksum error | Will show if the game's data has been corrupted, the game's checksums do not match the current disc's, or you are installing on a fresh machine | Reinstall game |
 | INFO 500 | Installation completed | You have the install cartridge inserted when it expects the game cartridge | Insert the game cartridge (in MAME, swap the cassette from "install" to "game" in the Slot Devices menu) |
 | INFO 506 | Installation completed  | | Restart machine |
+| INFO 508 | Installation completed  | | Restart machine |
 | NOTE 602 | CD-ROM drive version update in progress | | Wait until it finishes installing |
 | NOTE 603 | CD-ROM drive version update complete | | Restart machine |
 | NOTE 604 | CD-ROM drive version update | The game requires a newer firmware for the CD-ROM drive | Press test button to update firmware |
