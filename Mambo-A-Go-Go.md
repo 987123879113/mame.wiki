@@ -1,4 +1,4 @@
-## Mambo A Go-Go(`mamboagg`)
+## Mambo A Go-Go (`mamboagg`)
 ## Mambo A Go-Go e-Amusement (`mamboagga`)
 Should automatically start installing the game upon fresh boot.
 
