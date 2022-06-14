@@ -1,3 +1,5 @@
 # Installation
-## pop'n stage EX (`popnstex`)
-No installation required. Just start the game.
+
+| MAME name | Game Name | Installation Instructions |
+|-----------|-----------|--------------|
+| popnstex | pop'n stage EX  | No installation |
