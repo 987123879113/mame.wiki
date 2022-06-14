@@ -1,29 +1,31 @@
 # Installation
-- Dance Dance Revolution
-- Dance Dance Revolution - Internet Ranking Ver
-- Dance Dance Revolution 2nd Mix
-- Dance Dance Revolution 2nd Mix - Link Ver
-- Dance Dance Revolution 2nd Mix with beatmaniaIIDX CLUB VERSiON
-- Dance Dance Revolution 2nd Mix with beatmaniaIIDX substream CLUB VERSiON 2
-- Dance Dance Revolution 3rd Mix
-- Dance Dance Revolution 3rd Mix Plus
-- Dance Dance Revolution 4th Mix
-- Dance Dance Revolution 4th Mix Solo
-- Dance Dance Revolution 4th Mix Plus
-- Dance Dance Revolution 4th Mix Plus Solo
-- DDRMAX - Dance Dance Revolution 6th Mix
-- DDRMAX2 - Dance Dance Revolution 7th Mix
-- Dance Dance Revolution Extreme
-- Dance Dance Revolution USA
-- Dance Dance Revolution Best of Cool Dancers
-- Dance Dance Revolution Solo Bass Mix
-- Dance Dance Revolution Solo 2000
-- Dance Dance Revolution Karaoke Mix
-- Dancing Stage Featuring Disney's Rave
-- Dancing Stage featuring TRUE KiSS DESTiNATiON
-- Dancing Stage featuring Dreams Come True
+- Dance Dance Revolution (`ddru`/`ddrja`/`ddrjb`/`ddra`)
+- Dance Dance Revolution - Internet Ranking Ver (`ddrj`)
+- Dance Dance Revolution 2nd Mix (`ddr2m`)
+- Dance Dance Revolution 2nd Mix - Link Ver (`ddr2ml`/`ddr2mla`)
+- Dance Dance Revolution 2nd Mix with beatmaniaIIDX CLUB VERSiON (`ddr2mc`)
+- Dance Dance Revolution 2nd Mix with beatmaniaIIDX substream CLUB VERSiON 2 (`ddr2mc2`)
+- Dance Dance Revolution 3rd Mix (`ddr3mj`/`ddr3ma`)
+- Dance Dance Revolution 3rd Mix - Ver.Korea (`ddr3mka`)
+- Dance Dance Revolution 3rd Mix - Ver.Korea2 (`ddr3mk`)
+- Dance Dance Revolution 3rd Mix Plus (`ddr3mp`)
+- Dance Dance Revolution 4th Mix (`ddr4mj`/`ddr4m`)
+- Dance Dance Revolution 4th Mix Solo (`ddr4msj`/`ddr4ms`)
+- Dance Dance Revolution 4th Mix Plus (`ddr4mp`)
+- Dance Dance Revolution 4th Mix Plus Solo (`ddr4mps`)
+- DDRMAX - Dance Dance Revolution 6th Mix (`ddrmax`)
+- DDRMAX2 - Dance Dance Revolution 7th Mix (`ddrmax2`)
+- Dance Dance Revolution Extreme (`ddrextrm`)
+- Dance Dance Revolution USA (`ddrusa`)
+- Dance Dance Revolution Best of Cool Dancers (`ddrbocd`)
+- Dance Dance Revolution Solo Bass Mix (`ddrsbm`)
+- Dance Dance Revolution Solo 2000 (`ddrs2kj`/`ddrs2k`)
+- Dance Dance Revolution Karaoke Mix (`ddrkara`)
+- Dancing Stage Featuring Disney's Rave (`dsfdr`)
+- Dancing Stage featuring TRUE KiSS DESTiNATiON (`dsftkd`)
+- Dancing Stage featuring Dreams Come True (`dsfdct`/`dsfdcta`)
 
-- Dancing Stage
-- Dancing Stage - Internet Ranking Ver
-- Dancing Stage Euro Mix
-- Dancing Stage Euro Mix 2
+- Dancing Stage (`dstagea`)
+- Dancing Stage - Internet Ranking Ver (`dstage`)
+- Dancing Stage Euro Mix (`dsem`)
+- Dancing Stage Euro Mix 2 (`dsem2`)
