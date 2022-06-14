@@ -7,4 +7,5 @@
 | NOTE 602 | CD-ROM drive version update in progress | | Wait until it finishes installing |
 | NOTE 603 | CD-ROM drive version update complete | | Restart machine |
 | NOTE 604 | CD-ROM drive version update | The game requires a newer firmware for the CD-ROM drive | Press test button to update firmware |
+| NOTE 605 | RTC-RAM cleared | You will see this after installing a new game. You will get this message every time on real hardware if the RTC battery is dead. | Press the test button to continue |
 
