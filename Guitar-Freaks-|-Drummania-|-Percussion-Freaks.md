@@ -1,20 +1,20 @@
 # Installation
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
-| ddru | DrumMania | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| drmnu | DrumMania | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| drmna | DrumMania | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| drmn2m | DrumMania 2nd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| drmn2mpu | DrumMania 2nd Mix Session Power Up Kit | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| drmn3m | DrumMania 3rd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| drmn4m | DrumMania 4th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| drmn5m | DrumMania 5th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| drmn6m | DrumMania 6th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| drmn7ma | DrumMania 7th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| drmn7m | DrumMania 7th Mix power-up ver.  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| drmn8m | DrumMania 8th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| drmn9m | DrumMania 9th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| drmn10m | DrumMania 10th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| drmn | DrumMania (GQ881 VER. JAD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| drmnu | DrumMania (GQ881 VER. UAB) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| drmna | DrumMania (GQ881 VER. JAD ALT CD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| drmn2m (GE912 VER. JAB) | DrumMania 2nd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| drmn2mpu (GE912 VER. JAB) | DrumMania 2nd Mix Session Power Up Kit | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| drmn3m | DrumMania 3rd Mix (G*A23 VER. JAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| drmn4m | DrumMania 4th Mix (G*A25 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| drmn5m | DrumMania 5th Mix (G*B05 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| drmn6m | DrumMania 6th Mix (G*B16 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| drmn7ma | DrumMania 7th Mix (G*C07 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| drmn7m | DrumMania 7th Mix power-up ver. (G*C07 VER. JBA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| drmn8m | DrumMania 8th Mix (G*C38 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| drmn9m | DrumMania 9th Mix (G*D09 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| drmn10m | DrumMania 10th Mix (G*D40 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
 
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
@@ -49,17 +49,19 @@
 
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
-| pcnfrk | Percussion Freaks | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| pcnfrka | Percussion Freaks | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| pcnfrkk | Percussion Freaks | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| pcnfrk2m | Percussion Freaks 2nd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| pcnfrk2mk | Percussion Freaks 2nd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| pcnfrk3m | Percussion Freaks 3rd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| pcnfrk3mk | Percussion Freaks 3rd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| pcnfrk4m | Percussion Freaks 4th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| pcnfrk4mk | Percussion Freaks 4th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| pcnfrk5m | Percussion Freaks 5th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| pcnfrk5mk | Percussion Freaks 5th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| pcnfrk6m | Percussion Freaks 6th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| pcnfrk7m | Percussion Freaks 7th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| pcnfrk8m | Percussion Freaks 8th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| pcnfrk | Percussion Freaks (GQ881 VER. EAB) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| pcnfrka | Percussion Freaks (GQ881 VER. AAB) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| pcnfrkk | Percussion Freaks (GQ881 VER. KAB) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| pcnfrk2m | Percussion Freaks 2nd Mix (GE912 VER. AAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| pcnfrk2mk | Percussion Freaks 2nd Mix (GE912 VER. KAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| pcnfrk3m | Percussion Freaks 3rd Mix (G*A23 VER. AAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| pcnfrk3mk | Percussion Freaks 3rd Mix (G*A23 VER. KAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| pcnfrk4m | Percussion Freaks 4th Mix (G*A25 VER. AAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| pcnfrk4mk | Percussion Freaks 4th Mix (G*A25 VER. KAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| pcnfrk5m | Percussion Freaks 5th Mix (G*B05 VER. AAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| pcnfrk5mk | Percussion Freaks 5th Mix (G*B05 VER. KAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| pcnfrk6m | Percussion Freaks 6th Mix (G*B16 VER. AAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| pcnfrk7m | Percussion Freaks 7th Mix (G*C07 VER. AAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| pcnfrk8m | Percussion Freaks 8th Mix (G*C38 VER. AAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| pcnfrk9m | Percussion Freaks 9th Mix eAmusement (G*D09 VER. ABA) | NOT A GAME |
+| pcnfrk10m | Percussion Freaks 10th Mix eAmusement (G*D40 VER. ACA) | NOT A GAME |
