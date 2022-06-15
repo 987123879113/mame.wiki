@@ -4,5 +4,5 @@
 
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
-| mamboagg | Mambo A Go-Go | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| mamboagga | Mambo A Go-Go e-Amusement | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| mamboagg | Mambo A Go-Go (GQA40 VER. JAB)| [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| mamboagga | Mambo A Go-Go e-Amusement (GQA40 VER. JRB)| [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
