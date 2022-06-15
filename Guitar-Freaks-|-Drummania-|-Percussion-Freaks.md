@@ -4,8 +4,8 @@
 | drmn | DrumMania (GQ881 VER. JAD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | drmnu | DrumMania (GQ881 VER. UAB) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | drmna | DrumMania (GQ881 VER. JAD ALT CD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| drmn2m (GE912 VER. JAB) | DrumMania 2nd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| drmn2mpu (GE912 VER. JAB) | DrumMania 2nd Mix Session Power Up Kit | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| drmn2m | DrumMania 2nd Mix (GE912 VER. JAB) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| drmn2mpu | DrumMania 2nd Mix Session Power Up Kit (GE912 VER. JAB) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | drmn3m | DrumMania 3rd Mix (G*A23 VER. JAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | drmn4m | DrumMania 4th Mix (G*A25 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
 | drmn5m | DrumMania 5th Mix (G*B05 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
