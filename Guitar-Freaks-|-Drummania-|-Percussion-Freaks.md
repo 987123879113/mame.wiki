@@ -18,34 +18,36 @@
 
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
-| gtrfrksjc | Guitar Freaks | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrksac | Guitar Freaks | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrksuc | Guitar Freaks | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrksc | Guitar Freaks | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrksj | Guitar Freaks Ver 1.01 | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrksu | Guitar Freaks Ver 1.01 | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrksa | Guitar Freaks Ver 1.01 | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrks | Guitar Freaks Ver 1.01 | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrk2mja | Guitar Freaks 2nd Mix | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrk2mua | Guitar Freaks 2nd Mix | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrk2mka | Guitar Freaks 2nd Mix | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrk2maa | Guitar Freaks 2nd Mix | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrk2ma | Guitar Freaks 2nd Mix | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrk2m | Guitar Freaks 2nd Mix Ver 1.01 | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrk2ml1 | Guitar Freaks 2nd Mix Link Kit 1 | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtrfrk2ml2 | Guitar Freaks 2nd Mix Link Kit 2 | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| gtfrk3m | Guitar Freaks 3rd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| gtfrk3ma | Guitar Freaks 3rd Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| gtrfrk4m | Guitar Freaks 4th Mix | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
-| gtrfrk5m | Guitar Freaks 5th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| gtrfrk6m | Guitar Freaks 6th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| gtrfrk7m | Guitar Freaks 7th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| gtrfrk8ma | Guitar Freaks 8th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| gtrfrk8m | Guitar Freaks 8th Mix power-up ver. | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| gtrfrk9m | Guitar Freaks 9th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| gtfrk10m | Guitar Freaks 10th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| gtfrk10ma | Guitar Freaks 10th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
-| gtfrk11m | Guitar Freaks 11th Mix  | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtrfrksjc | Guitar Freaks (GQ886 VER. JAC) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrksac | Guitar Freaks (GQ886 VER. AAC) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrksuc | Guitar Freaks (GQ886 VER. UAC) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrksc | Guitar Freaks (GQ886 VER. EAC) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrksj | Guitar Freaks Ver 1.01 (GQ886 VER. JAD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrksu | Guitar Freaks Ver 1.01 (GQ886 VER. UAD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrksa | Guitar Freaks Ver 1.01 (GQ886 VER. AAD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrks | Guitar Freaks Ver 1.01 (GQ886 VER. EAD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrk2mja | Guitar Freaks 2nd Mix (GQ883 VER. JAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrk2mua | Guitar Freaks 2nd Mix (GQ883 VER. UAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrk2mka | Guitar Freaks 2nd Mix (GQ883 VER. KAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrk2maa | Guitar Freaks 2nd Mix (GQ883 VER. AAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrk2ma | Guitar Freaks 2nd Mix (GQ883 VER. EAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrk2m | Guitar Freaks 2nd Mix Ver 1.01 (GQ883 VER. JAD) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrk2ml1 | Guitar Freaks 2nd Mix Link Kit 1 (GE929 VER. JAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtrfrk2ml2 | Guitar Freaks 2nd Mix Link Kit 2 (GC929 VER. JBB)| [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| gtfrk3m | Guitar Freaks 3rd Mix (GE949 VER. JAC)| [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| gtfrk3ma | Guitar Freaks 3rd Mix (GE949 VER. JAB)| [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| gtfrk3mb | Guitar Freaks 3rd Mix - security cassette versionup (949JAZ02)| NOT A GAME |
+| gtrfrk4m | Guitar Freaks 4th Mix (G*A24 VER. JAA)| [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
+| gtrfrk5m | Guitar Freaks 5th Mix (G*A26 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtrfrk6m | Guitar Freaks 6th Mix (G*B06 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtrfrk7m | Guitar Freaks 7th Mix (G*B17 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtrfrk8ma | Guitar Freaks 8th Mix (G*C08 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtrfrk8m | Guitar Freaks 8th Mix power-up ver. (G*C08 VER. JBA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtrfrk9m | Guitar Freaks 9th Mix (G*C39 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtfrk10m | Guitar Freaks 10th Mix (G*D10 VER. JBA)| [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtfrk10ma | Guitar Freaks 10th Mix (G*D10 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| gtfrk10mb | Guitar Freaks 10th Mix eAmusement (G*D10 VER. JBA) | NOT A GAME |
+| gtfrk11m | Guitar Freaks 11th Mix (G*D39 VER. JAA) | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
 
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
