@@ -3,7 +3,7 @@
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
 | kbm | Keyboardmania | [Method 1](#method-1) |
-| kbh | Keyboardheaven | [Method 1](#method-1) |
+| kbh | Keyboardheaven (Korea) | [Method 1](#method-1) |
 | kbm2nd | Keyboardmania 2nd Mix | [Method 2](#method-2) |
 | kbm3rd | Keyboardmania 3rd Mix  | [Method 2](#method-2) |
 
