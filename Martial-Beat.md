@@ -4,4 +4,4 @@
 
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
-| mrtlbeat | Martial Beat | [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
+| mrtlbeat | Martial Beat (G*B47 VER. JBA)| [Method 3](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-3) |
