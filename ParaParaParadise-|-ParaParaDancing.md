@@ -14,3 +14,8 @@ Press test button when you see multiple errors on the boot screen. Select "ALL F
 
 ## Method 2
 Press test button when it tells you to. Select "BOOKKEEPING" and then "SAVE AND EXIT". Restart MAME and you'll boot into the game.
+
+## Session play
+Launch MAME with the following parameters to connect to a server (in this case, 127.0.0.1) on the specified port (in this case, 12345): `mame.exe ppp1mp -rs232_network null_modem -bitbanger1 socket.127.0.0.1:12345`
+
+For this to work you must configure the RX/TX baud 9600 for both machines in the "Machine Configuration" menu.
