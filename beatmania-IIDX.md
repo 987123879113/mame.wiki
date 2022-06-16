@@ -29,6 +29,16 @@ Press test button to enter the operator menu when it says "E150 BACKUP DATA ERRO
 # Turntable Digital/Analog Configuration (Bemani branch only)
 The Bemani branch includes a hack for the turntable that allows you to switch between digital and analog inputs for the turntable. Press tab > go to Machine Configuration to find the settings. Please note that the Bemani branch has separate keybinds for digital and analog turntables. It is recommended you use the "Turntable (Analog) Analog" keybinds for controllers with digital inputs (anything that works with an absolute turntable value, such as the turntables that work with Infinitas), and "Turntable (Digital) Analog Inc" and "Turntable (Digital) Analog Dec" keybinds for controllers with digital inputs (such as a KOC that are left/right buttons only).
 
+# Session with DDR
+It is possible to session with DDR for the games that support it.
+
+Launch MAME with the following parameters to connect to a server (in this case, 127.0.0.1) on the specified port (in this case, 12345).
+`mame.exe bmiidxc2 -rs232_network null_modem -bitbanger1 socket.127.0.0.1:12345`
+
+For IIDX and DDR session (Club Ver 1): set both games to RX/TX baud 19200 in the "Machine Configuration" tab.  
+For IIDX and DDR session (Club Ver 2): set both games to RX/TX baud 38400 in the "Machine Configuration" tab.
+
+
 # Videos (advanced users only)
 **Bemani branch only!**
 
