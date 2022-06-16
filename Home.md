@@ -1,5 +1,11 @@
 Unofficial Bemani-focused fork of MAME. This is not meant to replace official MAME for general use. It includes a bunch of hacks to make playing Bemani games more comfortable, and/or implements new or experimental changes before I submit them to the official MAME repository. I do not guarantee compatibility with non-Bemani games or hardware.
 
+# Download
+Windows: https://nightly.link/987123879113/mame/workflows/ci-windows/master?status=completed  
+Linux: https://nightly.link/987123879113/mame/workflows/ci-linux/master?status=completed  
+MacOS: https://nightly.link/987123879113/mame/workflows/ci-macos/master?status=completed  
+
+
 # System 573 audio offset
 This fork features an audio offset for System 573 digital audio games. If you open a System 573 digital audio game then you should find the "Audio Offset" slider available in the "Slider Controls" options menu in MAME.
 
