@@ -64,4 +64,18 @@ You can additionally configure the `pa_latency` setting.
 
 See [the official MAME documentation](https://docs.mamedev.org/commandline/commandline-all.html#portaudio-options) for detailed explanations of `pa_device`, `pa_api`, and `pa_latency`.
 
-You can also save the settings to your mame.ini so you do not need to specify the `sound`, `pa_device`, `pa_api`, and `pa_latency` on the command line.
+You can also save the settings to your mame.ini so you do not need to specify the `sound`, `pa_device`, `pa_api`, and `pa_latency` on the command line like such:
+```
+#
+# OSD SOUND OPTIONS
+#
+sound                     portaudio
+audio_latency             0
+
+#
+# PORTAUDIO OPTIONS
+#
+pa_api                    "Windows WASAPI"
+pa_device                 default
+pa_latency                0.003334
+```
