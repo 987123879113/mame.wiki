@@ -67,6 +67,22 @@ When it asks you to install "GE885 JAA": Press tab, go to "Machine Configuration
 
 When the machine boots again it should ask you to install "GE984 JAA DDR CLUB KIT2 INSTALLER". Press the test button to install the game at this point. Once installation is complete, it will say "GE984 JAA VERSION UP COMPLETE". Press tab, go to "Machine Configuration", change CD to 2, then select "Reset Machine" once more to boot into the game.
 
+# Edit data and score saving with memory card
+You can use a memory card save file to load edits and save scores.
+
+For saving scores, you can download a save file with the required link data already pre-initialized from DDR Freak's gamesaves section: http://www.ddrfreak.com/versions/listver.php
+Under the saves page for the specific game you want to play, download the ".MC" file. Extract the contents (newlinkdata.mc) to a folder of your choice.
+
+To load memory card file through command line: Launch MAME with the `-memcard1 newlinkdata.mc` parameter (`-memcard2` is also available for 2P side memcard slot). Example: `mame.exe ddrextrm -memcard1 newlinkdata.mc`
+
+To load the memory card file from the GUI:
+1. Press tab to open menu
+2. Open "File Manager" submenu
+3. Scroll down to "memcard1 (memc1)" OR "memcard2 (memc2)" and press enter
+4. Select your memory card file from file selecter
+5. Restart machine
+
+
 
 # Session with IIDX
 It is possible to session with IIDX for the games that support it.
