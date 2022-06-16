@@ -10,8 +10,8 @@
 | ddr2m | Dance Dance Revolution 2nd Mix (GN895 VER. JAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddr2ml | Dance Dance Revolution 2nd Mix - Link Ver (GE885 VER. JBB) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddr2mla | Dance Dance Revolution 2nd Mix - Link Ver (GE885 VER. JBA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddr2mc | Dance Dance Revolution 2nd Mix with beatmaniaIIDX CLUB VERSiON (GE896 VER. JAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
-| ddr2mc2 | Dance Dance Revolution 2nd Mix with beatmaniaIIDX substream CLUB VERSiON 2 (GE984 VER. JAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
+| ddr2mc | Dance Dance Revolution 2nd Mix with beatmaniaIIDX CLUB VERSiON (GE896 VER. JAA) | [See here](#ddr2mc) |
+| ddr2mc2 | Dance Dance Revolution 2nd Mix with beatmaniaIIDX substream CLUB VERSiON 2 (GE984 VER. JAA) | [See here](#ddr2mc2) |
 | ddr3mj | Dance Dance Revolution 3rd Mix (GN887 VER. JAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | ddr3ma | Dance Dance Revolution 3rd Mix (GN887 VER. AAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
 | ddr3mka | Dance Dance Revolution 3rd Mix - Ver.Korea (GN887 VER. KAA) | [Method 2](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-2) |
@@ -56,3 +56,13 @@ After restarting the machine, you will be asked if you have the "GE887 JA/GN887 
 Press test button to install GC910JA. Select the left option ("はい") and press start when it asks if you have the "GC910JA" security cart inserted. Select the far left option, "GN884/GC884 JA D.S. f TKD", when you are prompted to select what game you are converting from. Select the left option ("はい") and press start when it asks if you have the "GN884/GC884 JA Dancing Stage featuring TRUE KiSS DESTiNATiON" security cart inserted. You will be asked to insert the "GN884/GC884 JA" security cartridge and restart the machine after installation has finished. Press tab and go to the "Slot Devices" section. Change the cassette from "game" to "install" then select "Reset Machine". 
 
 After restarting the machine, you will be asked if you have the "GN884/GC884 JA" security cartridge inserted after the flash ROM check finishes. Select the left option ("はい") and press start. Once the update verification has completed, the game will tell you that the conversion has completed and ask you to insert the "GC910 JA" security cart again. Press tab and go to the "Slot Devices" section. Change the cassette from "install" to "game" then select "Reset Machine". Once you reset the machine you should boot into the game.
+
+## ddr2mc
+You will see an incorrect security cassette error when you boot initially. Press tab, go to "Machine Configuration", change CD to 1, then select "Reset Machine". 
+
+When the machine boots again it should ask you to install "GE896 JAA DDR CLUB KIT INSTALLER". Press the test button to install the game at this point. Once installation is complete, it will say "GE896 JAA VERSION UP COMPLETE". Press tab, go to "Machine Configuration", change CD to 2, then select "Reset Machine" once more to boot into the game.
+
+## ddr2mc2
+When it asks you to install "GE885 JAA": Press tab, go to "Machine Configuration", change CD to 1, then select "Reset Machine". 
+
+When the machine boots again it should ask you to install "GE984 JAA DDR CLUB KIT2 INSTALLER". Press the test button to install the game at this point. Once installation is complete, it will say "GE984 JAA VERSION UP COMPLETE". Press tab, go to "Machine Configuration", change CD to 2, then select "Reset Machine" once more to boot into the game.
