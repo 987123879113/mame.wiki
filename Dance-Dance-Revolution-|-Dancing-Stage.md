@@ -76,3 +76,27 @@ Launch MAME with the following parameters to connect to a server (in this case, 
 
 For IIDX and DDR session (Club Ver 1): set both games to RX/TX baud 19200 in the "Machine Configuration" tab.  
 For IIDX and DDR session (Club Ver 2): set both games to RX/TX baud 38400 in the "Machine Configuration" tab.
+
+
+# Session between Solo machines
+Solo machines can be sessioned together for a 4 player team battle mode. 
+
+According to the game's manual, all machines must be linked together in a chain, with the end machines only having one connection each like such:
+```
+mame.exe ddrs2kj -bitbanger2 socket.127.0.0.1:12345 
+mame.exe ddrs2kj -bitbanger1 socket.127.0.0.1:12345 -bitbanger2 socket.127.0.0.1:12346
+mame.exe ddrs2kj -bitbanger1 socket.127.0.0.1:12346 -bitbanger2 socket.127.0.0.1:12347
+mame.exe ddrs2kj -bitbanger1 socket.127.0.0.1:12347
+```
+
+This doesn't have great performance due to implementation details in MAME and can be a bit of a struggle to get all machines configured properly. 
+
+As a replacement, I have made a relay server that simplifies setup and improves performance by having all clients connect to a single central server where all packets are broadcast to all clients.
+
+Server: https://gist.github.com/987123879113/f9363d18cd8947383ee5a27b6253cc81
+
+Simply launch all games pointing to the one server: `mame.exe ddrs2kj -bitbanger1 socket.127.0.0.1:12345` (replace 127.0.0.1:12345 with the appropriate server)
+
+
+
+Once the machines are connected: go into the operator menu, open the "NETWORK OPTIONS" submenu, and configure all machines so that they have a unique ID (1, 2, 3, 4). On the mode select screen press the down arrow 3 times to enable link play.
