@@ -58,10 +58,10 @@ The valid `pa_api` options are listed after "PortAudio:" ("MME", "Windows WDM-KS
 
 Not all devices will allow WASAPI so you must choose a valid `pa_device` and `pa_api` combination for your setup.
 
-Once you've decided on a combination, you can specify the API and device like such: `mame -w ddrextrm -pa_api "Windows WASAPI" -pa_device "NX-EDG27 (NVIDIA High Definition Audio)"`.
+Once you've decided on a combination, you can specify the API and device like such: `mame -w ddrextrm -sound portaudio -pa_api "Windows WASAPI" -pa_device "NX-EDG27 (NVIDIA High Definition Audio)"`.
 
 You can additionally configure the `pa_latency` setting.
 
 See [the official MAME documentation](https://docs.mamedev.org/commandline/commandline-all.html#portaudio-options) for detailed explanations of `pa_device`, `pa_api`, and `pa_latency`.
 
-You can also save the settings to your mame.ini so you do not need to specify the `pa_device`, `pa_api`, and `pa_latency` on the command line.
+You can also save the settings to your mame.ini so you do not need to specify the `sound`, `pa_device`, `pa_api`, and `pa_latency` on the command line.
