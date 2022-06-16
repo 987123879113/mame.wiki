@@ -16,10 +16,17 @@ The Bemani branch includes a hack for the turntable that allows you to switch be
 # Floppy Usage
 You can use floppy disks with beatmania III in MAME.
 
-To load the floppy disk from the command line: TODO
+To load the floppy disk from the command line: 
+Launch MAME with the `-flop floppy_disk_name.img` parameter. 
+Example: `mame.exe bm3final -flop bm3.img`
 
-To load the floppy disk from the GUI: TODO
+To load the floppy disk from the GUI:
+1. Press tab to open menu
+2. Open "File Manager" submenu
+3. Scroll down to "floppydisk (flop)" and press enter
+4. Select your disk image file from file selecter
+5. Restart machine
 
-An existing fully unlocked save file for beatmania III THE FINAL can be found here: [sozai unlocked data with no scores, for beatmania III THE FINAL](https://lay.bm5keys-forever.com/en/2019/12/0score-sozai/)
+An existing fully unlocked save file for beatmania III THE FINAL can be found here: [sozai unlocked data with no scores, for beatmania III THE FINAL](https://lay.bm5keys-forever.com/en/2019/12/0score-sozai/) and [Distribution of beatmania III save data: Just before unlocking mnemoniq](https://lay.bm5keys-forever.com/en/2019/04/mnemoniq-ed-data/)
 
 To use your own existing floppy disks, see the following article: [Backup original beatmania III floppies in Windows 10](https://lay.bm5keys-forever.com/en/2019/04/iii-fd-backup/)
