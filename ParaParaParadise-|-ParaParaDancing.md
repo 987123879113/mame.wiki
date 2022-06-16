@@ -19,3 +19,5 @@ Press test button when it tells you to. Select "BOOKKEEPING" and then "SAVE AND 
 Launch MAME with the following parameters to connect to a server (in this case, 127.0.0.1) on the specified port (in this case, 12345): `mame.exe ppp1mp -rs232_network null_modem -bitbanger1 socket.127.0.0.1:12345`
 
 For this to work you must configure the RX/TX baud 9600 for both machines in the "Machine Configuration" menu.
+
+Additionally, in-game you must open the operator menu, go to the "NETWORK OPTIONS" menu, and change ONE of the machines to "SLAVE". If the two machines are successfully linked then the bottom should say "NETWORK STATUS GOOD".
