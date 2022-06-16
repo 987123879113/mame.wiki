@@ -1,1 +1,1 @@
-WIP
+Unofficial Bemani-focused fork of MAME. This is not meant to replace official MAME for general use. It includes a bunch of hacks to make playing Bemani games more comfortable, and/or implements new or experimental changes before I submit them to the official MAME repository.
