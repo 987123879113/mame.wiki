@@ -12,3 +12,6 @@ Press test when backup battery error occurs during boot. Select "BACKUP CLEAR" t
 
 ## Method 2
 Press test when backup battery error occurs during boot. Select "ALL FACTORY SETTINGS" and then follow the prompts to initialize the settings.  Select "SOUND CHECK" and then "INITIALIZE SOUND FLASH" and then follow the prompts to initialize the sound flash. You can start the game now.
+
+# Session between GF/DM/KBM
+TODO
