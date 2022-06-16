@@ -4,3 +4,64 @@ Unofficial Bemani-focused fork of MAME. This is not meant to replace official MA
 This fork features an audio offset for System 573 digital audio games. If you open a System 573 digital audio game then you should find the "Audio Offset" slider available in the "Slider Controls" options menu in MAME.
 
 If you do not wish to use this fork but do wish to control the audio offset for System 573 digital audio games then you can use a Lua script I have prepared: https://github.com/987123879113/mame_cheats/blob/main/scripts/sys573_audio_offset.lua
+
+# Audio latency
+You will run into audio latency if you do not configure your MAME setup properly. The recommended setup is to use PortAudio with WASAPI (or whatever the lowest latency API is for your operating system).
+
+To see what PortAudio APIs and devices are available for your machine, launch MAME with the following command:
+`mame -w -sound portaudio -verbose`.
+You will see a bunch of messages in the console like such:
+```
+Attempting load of mame.ini
+...
+PortAudio: API MME has 20 devices
+PortAudio: MME: " - Input"
+PortAudio: MME: "Microphone (3- USB Camera-B4.09"
+PortAudio: MME: "Line (AVerMedia Live Gamer HD 2"
+PortAudio: MME: "Digital Audio Interface (AVerMe"
+PortAudio: MME: "Headset Microphone (Razer Krake"
+...
+PortAudio: MME: " - Output"
+PortAudio: MME: "Headset Earphone (Razer Kraken "
+PortAudio: MME: "Digital Audio (S/PDIF) (High De"
+PortAudio: MME: "NX-EDG27 (NVIDIA High Definitio"
+...
+PortAudio: API Windows DirectSound has 20 devices
+PortAudio: Windows DirectSound: "Primary Sound Capture Driver"
+PortAudio: Windows DirectSound: "Headset Microphone (Razer Kraken 7.1 V2)"
+PortAudio: Windows DirectSound: "Primary Sound Driver" (default)
+PortAudio: Windows DirectSound: "Headset Earphone (Razer Kraken 7.1 V2)"
+PortAudio: Windows DirectSound: "Digital Audio (S/PDIF) (High Definition Audio Device)"
+PortAudio: Windows DirectSound: "NX-EDG27 (NVIDIA High Definition Audio)"
+...
+PortAudio: API Windows WASAPI has 18 devices
+PortAudio: Windows WASAPI: "Headset Earphone (Razer Kraken 7.1 V2)"
+PortAudio: Windows WASAPI: "Digital Audio (S/PDIF) (High Definition Audio Device)"
+PortAudio: Windows WASAPI: "NX-EDG27 (NVIDIA High Definition Audio)"
+PortAudio: Windows WASAPI: "Headset Microphone (Razer Kraken 7.1 V2)"
+...
+PortAudio: API Windows WDM-KS has 22 devices
+PortAudio: Windows WDM-KS: "Output (NVIDIA High Definition Audio)"
+PortAudio: Windows WDM-KS: "SPDIF Out (HD Audio SPDIF out)"
+PortAudio: Windows WDM-KS: "Headset Microphone (Razer Kraken 7.1 V2)"
+PortAudio: Windows WDM-KS: "Headset Earphone (Razer Kraken 7.1 V2)"
+PortAudio: Windows WDM-KS: "Microphone (VDVAD Wave)"
+PortAudio: Windows WDM-KS: "Speakers (VDVAD Wave)"
+...
+PortAudio: Sample rate is 48000 Hz, device output latency is 218.67 ms
+PortAudio: Allowed additional buffering latency is 18.00 ms/864 frames
+```
+
+Here, the valid `pa_device` options are listed in quotation marks ("Output (NVIDIA High Definition Audio)", "SPDIF Out (HD Audio SPDIF out)",  "Headset Microphone (Razer Kraken 7.1 V2)", etc).
+
+The valid `pa_api` options are listed after "PortAudio:" ("MME", "Windows WDM-KS", "Windows DirectSound", "Windows WASAPI").
+
+Not all devices will allow WASAPI so you must choose a valid `pa_device` and `pa_api` combination for your setup.
+
+Once you've decided on a combination, you can specify the API and device like such: `mame -w ddrextrm -pa_api "Windows WASAPI" -pa_device "NX-EDG27 (NVIDIA High Definition Audio)"`.
+
+You can additionally configure the `pa_latency` setting.
+
+See [the official MAME documentation](https://docs.mamedev.org/commandline/commandline-all.html#portaudio-options) for detailed explanations of `pa_device`, `pa_api`, and `pa_latency`.
+
+You can also save the settings to your mame.ini so you do not need to specify the `pa_device`, `pa_api`, and `pa_latency` on the command line.
