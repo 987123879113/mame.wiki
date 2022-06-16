@@ -66,3 +66,13 @@ When the machine boots again it should ask you to install "GE896 JAA DDR CLUB KI
 When it asks you to install "GE885 JAA": Press tab, go to "Machine Configuration", change CD to 1, then select "Reset Machine". 
 
 When the machine boots again it should ask you to install "GE984 JAA DDR CLUB KIT2 INSTALLER". Press the test button to install the game at this point. Once installation is complete, it will say "GE984 JAA VERSION UP COMPLETE". Press tab, go to "Machine Configuration", change CD to 2, then select "Reset Machine" once more to boot into the game.
+
+
+# Session with IIDX
+It is possible to session with IIDX for the games that support it.
+
+Launch MAME with the following parameters to connect to a server (in this case, 127.0.0.1) on the specified port (in this case, 12345).
+`mame.exe ddr2mc2 -rs232_network null_modem -bitbanger1 socket.127.0.0.1:12345`
+
+For IIDX and DDR session (Club Ver 1): set both games to RX/TX baud 19200 in the "Machine Configuration" tab.  
+For IIDX and DDR session (Club Ver 2): set both games to RX/TX baud 38400 in the "Machine Configuration" tab.
