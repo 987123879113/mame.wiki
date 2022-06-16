@@ -68,5 +68,18 @@
 | pcnfrk9m | Percussion Freaks 9th Mix eAmusement (G*D09 VER. ABA) | NOT A GAME |
 | pcnfrk10m | Percussion Freaks 10th Mix eAmusement (G*D40 VER. ACA) | NOT A GAME |
 
+
+# Edit data with memory card
+You can use a memory card save file to load edits and save scores.
+
+To load memory card file through command line: Launch MAME with the `-memcard1 newlinkdata.mc` parameter (`-memcard2` is also available for 2P side memcard slot). Example: `mame.exe ddrextrm -memcard1 newlinkdata.mc`
+
+To load the memory card file from the GUI:
+1. Press tab to open menu
+2. Open "File Manager" submenu
+3. Scroll down to "memcard1 (memc1)" OR "memcard2 (memc2)" and press enter
+4. Select your memory card file from file selecter
+5. Restart machine
+
 # Session between GF/DM/KBM
 TODO
