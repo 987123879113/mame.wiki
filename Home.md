@@ -1,9 +1,9 @@
 Unofficial Bemani-focused fork of MAME. This is not meant to replace official MAME for general use. It includes a bunch of hacks to make playing Bemani games more comfortable, and/or implements new or experimental changes before I submit them to the official MAME repository. I do not guarantee compatibility with non-Bemani games or hardware.
 
 # Download
-Windows: https://nightly.link/987123879113/mame/workflows/ci-windows/master?status=completed  
-Linux: https://nightly.link/987123879113/mame/workflows/ci-linux/master?status=completed  
-MacOS: https://nightly.link/987123879113/mame/workflows/ci-macos/master?status=completed  
+Windows: https://nightly.link/987123879113/mame/workflows/ci-windows/bemani?status=completed  
+Linux: https://nightly.link/987123879113/mame/workflows/ci-linux/bemani?status=completed  
+MacOS: https://nightly.link/987123879113/mame/workflows/ci-macos/bemani?status=completed  
 
 
 # System 573 audio offset
