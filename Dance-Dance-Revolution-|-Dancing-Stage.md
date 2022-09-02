@@ -82,7 +82,7 @@ To load the memory card file from the GUI:
 4. Select your memory card file from file selecter
 5. Restart machine
 
-
+Configure the keybinds to toggle the memory card insert/eject commands from the input assignment menu. The keybinds are at the very bottom of the menu, labeled "Insert/Eject Memory Card 1" and "Insert/Eject Memory Card 2". When you start a game you are required to insert or eject the card as you would when using a real machine. You can check if it's working properly by using the memory card test under the operator menu.
 
 # Session with IIDX
 It is possible to session with IIDX for the games that support it.
