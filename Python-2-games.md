@@ -1,0 +1,1 @@
+Playstation 2 emulation isn't implemented in MAME as of writing (Sept 2022). Don't even bother trying.
