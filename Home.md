@@ -9,7 +9,7 @@ MacOS: https://nightly.link/987123879113/mame/workflows/ci-macos/bemani?status=c
 # System 573 audio offset
 This fork features an audio offset for System 573 digital audio games. If you open a System 573 digital audio game then you should find the "Audio Offset" slider available in the "Slider Controls" options menu in MAME.
 
-If you do not wish to use this fork but do wish to control the audio offset for System 573 digital audio games then you can use a Lua script I have prepared: https://github.com/987123879113/mame_cheats/blob/main/scripts/sys573_audio_offset.lua
+If you do not wish to use this fork but do wish to control the audio offset for System 573 digital audio games then you can use a Lua script I have prepared: https://github.com/987123879113/mame_cheats/tree/main/plugins/sys573_digital_audio_offset
 
 # Audio latency
 You will run into audio latency if you do not configure your MAME setup properly. The recommended setup is to use PortAudio with WASAPI (or whatever the lowest latency API is for your operating system).
