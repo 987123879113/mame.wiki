@@ -24,6 +24,8 @@
 ## Method 1
 Press test button to enter the operator menu when it says "E150 BACKUP DATA ERROR". Select the "BACKUP CLEAR" entry then exit the menu to start the game.
 
+# I/O, ticker, or lighting (with real arcade hardware or custom controllers) via bemanitools
+Use [iidxio-mame-plugin](https://github.com/djhackersdev/iidxio-mame-plugin).
 
 
 # Turntable Digital/Analog Configuration (Bemani branch only)
