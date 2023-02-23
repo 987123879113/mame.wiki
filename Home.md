@@ -13,6 +13,9 @@ If you do not wish to use this fork but do wish to control the audio offset for 
 
 Drop it into the `plugins` folder and modify settings.json to your liking. Read the comments to figure out how to use the settings file. The default 28ms setting is what I personally found worked best for me.
 
+# beatmania IIDX I/O replacement hook via bemanitools
+You can replace the I/O for Twinkle beatmania IIDX games using [iidxio-mame-plugin](https://github.com/djhackersdev/iidxio-mame-plugin). This requires additional setup via bemanitools so read the README carefully. This allows for better I/O for game controllers as well as using real IIDX arcade hardware (I/O + ticker + lights).
+
 # Audio latency
 You will run into audio latency if you do not configure your MAME setup properly. The recommended setup is to use PortAudio with WASAPI (or whatever the lowest latency API is for your operating system).
 
