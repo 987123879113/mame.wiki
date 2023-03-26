@@ -1,6 +1,8 @@
 # Installation
 IF YOU ARE INSTALLING ON REAL HARDWARE: Be sure to set DIPSW 4 to ON to boot from the CD-ROM for installation. Switch DIPSW 4 to OFF when you've finished installation to boot from the flash card.
 
+(MAME only) If you get an ERROR 121 during installation, check that you are using the latest ROM files. The old security ROM files are not compatible with MAME anymore and it's easy to find the old outdated ROM files on the internet still so that is the most likely cause of the issue. You *must* have ROMs compatible with MAME 0.241 or later.
+
 ## Method 1
 Press test button to initialize flash ROM. Press test button again when flash ROM initialization is finished to boot game.
 
