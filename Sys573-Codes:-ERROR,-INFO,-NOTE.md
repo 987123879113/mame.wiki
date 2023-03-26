@@ -22,7 +22,7 @@
 | ERROR 118 | 1.0 | Config file error.<br>FILE=%s1<br>ERROR=%d2, LINE=%d3, COLUMN=%d4 | コンフィグファイルエラー.<br>FILE=%s1<br>ERROR=%d2, LINE=%d3, COLUMN=%d4 | |
 | ERROR 119 | 1.0 | You are using an incorrect CD-ROM.<br>Replace CD-ROM to %s1 and<br>turn on the main power. | CD-ROMが違います.<br>CD-ROMを%s1に交換し,電源を<br>入れ直してください. | |
 | ERROR 120 | 1.0 | Cassette is not installed.<br>Turn off the main power and install the<br>correct cassette then turn the power on. | カセットがセットされていません.<br>電源を切り,正しいカセットをセットして<br>再度電源を入れてください. | |
-| ERROR 121 | 1.0 | Cassette error. (%d1)<br>Cassette does not match this game.<br>Check if the cassette is for this<br>game (%s2)<br>Refer to manual for more information. | カセットエラー (%d1)<br>ゲームとカセットが対応していません.<br>カセットがこのゲーム(%s2)用のものか<br>確認してください.<br>詳しくは取り扱い説明書を参照してください. | |
+| ERROR 121 | 1.0 | Cassette error. (%d1)<br>Cassette does not match this game.<br>Check if the cassette is for this<br>game (%s2)<br>Refer to manual for more information. | カセットエラー (%d1)<br>ゲームとカセットが対応していません.<br>カセットがこのゲーム(%s2)用のものか<br>確認してください.<br>詳しくは取り扱い説明書を参照してください. | (MAME only) Make sure you're using the latest ROM files |
 | ERROR 122 | 1.0 | Incorrect cassette installed. | 不当なカセットです. | |
 | ERROR 123 | 1.0 | Incorrect cassette installed. | 不当なカセットです. | |
 | ERROR 124 | 1.0 | Incorrect cassette installed. | 不当なカセットです. | |
