@@ -58,14 +58,14 @@ Press test button to install GC910JA. Select the left option ("はい") and pres
 After restarting the machine, you will be asked if you have the "GN884/GC884 JA" security cartridge inserted after the flash ROM check finishes. Select the left option ("はい") and press start. Once the update verification has completed, the game will tell you that the conversion has completed and ask you to insert the "GC910 JA" security cart again. Press tab and go to the "Slot Devices" section. Change the cassette from "install" to "game" then select "Reset Machine". Once you reset the machine you should boot into the game.
 
 ## ddr2mc
-You will see an incorrect security cassette error when you boot initially. Press tab, go to "Machine Configuration", change CD to 1, then select "Reset Machine". 
+You will see an incorrect security cassette error when you boot initially. Press tab, go to "File Manager", change CD to "install", then select "Reset Machine". 
 
-When the machine boots again it should ask you to install "GE896 JAA DDR CLUB KIT INSTALLER". Press the test button to install the game at this point. Once installation is complete, it will say "GE896 JAA VERSION UP COMPLETE". Press tab, go to "Machine Configuration", change CD to 2, then select "Reset Machine" once more to boot into the game.
+When the machine boots again it should ask you to install "GE896 JAA DDR CLUB KIT INSTALLER". Press the test button to install the game at this point. Once installation is complete, it will say "GE896 JAA VERSION UP COMPLETE". Press tab, go to "File Manager", change CD to "runtime", then select "Reset Machine" once more to boot into the game.
 
 ## ddr2mc2
-When it asks you to install "GE885 JAA": Press tab, go to "Machine Configuration", change CD to 1, then select "Reset Machine". 
+When it asks you to install "GE885 JAA": Press tab, go to "File Manager", change CD to "install", then select "Reset Machine". 
 
-When the machine boots again it should ask you to install "GE984 JAA DDR CLUB KIT2 INSTALLER". Press the test button to install the game at this point. Once installation is complete, it will say "GE984 JAA VERSION UP COMPLETE". Press tab, go to "Machine Configuration", change CD to 2, then select "Reset Machine" once more to boot into the game.
+When the machine boots again it should ask you to install "GE984 JAA DDR CLUB KIT2 INSTALLER". Press the test button to install the game at this point. Once installation is complete, it will say "GE984 JAA VERSION UP COMPLETE". Press tab, go to "File Manager", change CD to "runtime", then select "Reset Machine" once more to boot into the game.
 
 # Edit data and score saving with memory card
 You can use a memory card save file to load edits and save scores.
