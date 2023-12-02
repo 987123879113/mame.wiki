@@ -6,6 +6,10 @@ Linux: https://nightly.link/987123879113/mame/workflows/ci-linux/bemani?status=c
 MacOS: https://nightly.link/987123879113/mame/workflows/ci-macos/bemani?status=completed  
 
 
+# Cheats
+Various cheats I've made for MAME can be found in my (mame_cheats repository)[https://github.com/987123879113/mame_cheats/tree/main/cheat]. Download the XML files, drop them into the `cheat` folder for your MAME installation, and enable cheats in the mame.ini (or run with `-cheat`) to make the cheats work. When cheats are enabled you can toggle on/off the cheats using the Cheats menu when you press tab. The cheats allow for things such as unlocking all songs, autoplay, or enabling debug menus depending on the game.
+
+
 # System 573 audio offset
 This fork features an audio offset for System 573 digital audio games. If you open a System 573 digital audio game then you should find the "Audio Offset" slider available in the "Slider Controls" options menu in MAME.
 
