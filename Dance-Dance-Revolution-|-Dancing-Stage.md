@@ -116,3 +116,6 @@ Simply launch all games pointing to the one server: `mame.exe ddrs2kj -bitbanger
 
 
 Once the machines are connected: go into the operator menu, open the "NETWORK OPTIONS" submenu, and configure all machines so that they have a unique ID (1, 2, 3, 4). On the mode select screen press the down arrow 3 times to enable link play.
+
+# I/O or lighting (with real arcade hardware or custom controllers) via bemanitools
+Use [bemanitools-mame-plugins](https://github.com/djhackersdev/bemanitools-mame-plugins).
