@@ -2,8 +2,8 @@
 
 | MAME name | Game Name | Installation Instructions |
 |-----------|-----------|--------------|
-| ddrja | Dance Dance Revolution (GC845 VER. JAA) | [See here](#ddrjaddrjb) |
-| ddrjb | Dance Dance Revolution (GC845 VER. JAB) | [See here](#ddrjaddrjb) |
+| ddrja | Dance Dance Revolution (GC845 VER. JAA) | [See here](#ddrja) |
+| ddrjb | Dance Dance Revolution (GC845 VER. JAB) | No installation |
 | ddru | Dance Dance Revolution (GN845 VER. UAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddra | Dance Dance Revolution (GN845 VER. AAA) | [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
 | ddrj | Dance Dance Revolution - Internet Ranking Ver (GC845 VER. JBA)| [Method 1](https://github.com/987123879113/mame/wiki/System-573-Installation-Instructions#method-1) |
@@ -44,8 +44,8 @@
 | ddrkids | Dance Dance Revolutions Kids (GQAN4 JAA) | No installation |
 
 
-## ddrja/ddrjb
-It is not possible to install or play these specific games because of incomplete data. You can play the Internet Ranking Ver (also referred to as DDR 1.5 by some people) instead.
+## ddrja
+It is not possible to install or play ddrja incomplete data. You can play `ddrjb` (DDR 1.0 JAB version) or `ddrj` Internet Ranking Ver (also referred to as DDR 1.5 by some people) instead.
 
 ## dsfdct
 Press test button to install GC910JC. Select the left option ("はい") and press start when it asks if you have the "GC910JC" security cart inserted. Select the left option ("はい") and press start when it asks if you wish to begin conversion from "GE887 JA/GN887 JA Dance Dance Revolution 3rdMIX". You will be asked to insert the "GE887 JA/GN887 JA" security cartridge and restart the machine after installation has finished. Press tab and go to the "Slot Devices" section. Change the cassette from "game" to "install" then select "Reset Machine". 
