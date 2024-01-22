@@ -13,7 +13,7 @@ Various cheats I've made for MAME can be found in my [mame_cheats repository](ht
 # System 573 audio offset
 This fork features an audio offset for System 573 digital audio games. If you open a System 573 digital audio game then you should find the "Audio Offset" slider available in the "Slider Controls" options menu in MAME.
 
-If you do not wish to use this fork but do wish to control the audio offset for System 573 digital audio games then you can use a Lua plugin I have prepared: https://github.com/987123879113/mame_cheats/tree/main/plugins/sys573_digital_audio_offset
+If you do not wish to use this fork but do wish to control the audio offset for System 573 digital audio games then you can use a Lua plugin I have prepared: https://github.com/mamedev/mame-goodies/tree/master/plugins/ksys573_da_offset
 
 Drop it into the `plugins` folder and modify settings.json to your liking. Read the comments to figure out how to use the settings file. The default 28ms setting is what I personally found worked best for me.
 
