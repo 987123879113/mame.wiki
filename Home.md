@@ -11,11 +11,9 @@ Various cheats I've made for MAME can be found in my [mame_cheats repository](ht
 
 
 # System 573 audio offset
-This fork features an audio offset for System 573 digital audio games. If you open a System 573 digital audio game then you should find the "Audio Offset" slider available in the "Slider Controls" options menu in MAME.
+The System 573 digital I/O emulation has been completely rewritten and should be roughly sample accurate with real hardware now. Any audio offset issues will be because of your computer setup (see WASAPI setup below for Windows) or other issues that aren't related to the digital I/O board itself, or maybe just personal preference/not being used to Sys573 DDR timings.
 
-If you do not wish to use this fork but do wish to control the audio offset for System 573 digital audio games then you can use a Lua plugin I have prepared: https://github.com/mamedev/mame-goodies/tree/master/plugins/ksys573_da_offset
-
-Drop it into the `plugins` folder and modify settings.json to your liking. Read the comments to figure out how to use the settings file. The default 28ms setting is what I personally found worked best for me.
+If you still wish to use an audio offset to play DDR in MAME, use the [ksys573_da_offset](https://github.com/mamedev/mame-goodies/tree/master/plugins/ksys573_da_offset) plugin to achieve the same audio offset functionality as the old Bemani fork. Drop it into the `plugins` folder and modify settings.json to your liking. Read the comments to figure out how to use the settings file.
 
 # Dance Dance Revolution and beatmania IIDX I/O replacement hook via bemanitools
 You can replace the I/O for System 573 Dance Dance Revolution and Twinkle beatmania IIDX games using [bemanitools-mame-plugins](https://github.com/djhackersdev/bemanitools-mame-plugins). This requires additional setup via bemanitools so read the README carefully. This allows for better I/O for game controllers as well as using real IIDX arcade hardware (I/O + ticker + lights) or real DDR arcade hardware.
