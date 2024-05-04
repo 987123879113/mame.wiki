@@ -1,6 +1,8 @@
 Unofficial Bemani-focused fork of MAME. This is not meant to replace official MAME for general use. It includes a bunch of hacks to make playing Bemani games more comfortable, and/or implements new or experimental changes before I submit them to the official MAME repository. I do not guarantee compatibility with non-Bemani games or hardware.
 
 # Download
+The builds provided here are meant to be extracted on top of a normal MAME installation. Download and install the latest version of MAME from https://mamedev.org/ and then extract the contents of the below build over top of the normal MAME installation.
+
 Windows: https://nightly.link/987123879113/mame/workflows/ci-windows/bemani?status=completed  
 Linux: https://nightly.link/987123879113/mame/workflows/ci-linux/bemani?status=completed  
 MacOS: https://nightly.link/987123879113/mame/workflows/ci-macos/bemani?status=completed  
