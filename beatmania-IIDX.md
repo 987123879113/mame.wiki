@@ -92,4 +92,4 @@ etc
 
 **!IMPORTANT!** 
 
-For beatmania IIDX 7th Style (JAB) and beatmania IIDX 8th Style, you must change the DVD player from XV-S1100 to XV-D701 for the videos to work.
+For beatmania IIDX 7th Style (JAB) and beatmania IIDX 8th Style, you must change the DVD player from XV-S1100 to XV-D701 in the operator menu for the videos to work.
